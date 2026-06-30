@@ -1,2 +1,1 @@
-# http-www.thestewartfamily.com
-Unity is strength
+https://claude.ai/public/artifacts/7f35b09a-b0f7-4db4-868d-e54dc6859d11
